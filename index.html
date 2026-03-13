@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glamour Salon – Premium Beauty Experience</title>
+  <meta name="description"
+    content="Experience luxury hair and beauty services at Glamour Salon. Book your appointment online today." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ═══ LOADER ═══ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">✦</div>
+      <p>Glamour Salon</p>
+    </div>
+  </div>
+
+  <!-- ═══ CUSTOM CURSOR ═══ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">✦</span>
+      <span class="logo-text">Glamour<em>Salon</em></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About Us</a></li>
+      <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+      <li><a href="#appointment" class="nav-link" data-section="appointment">Appointment</a></li>
+      <li><a href="#location" class="nav-link" data-section="location">Location</a></li>
+    </ul>
+    <a href="#appointment" class="btn-book-nav">Book Now</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══ HOME SECTION ═══ -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg">
+      <div class="hero-orb orb1"></div>
+      <div class="hero-orb orb2"></div>
+      <div class="hero-orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Premium Beauty Studio</div>
+      <h1 class="hero-title">
+        <span class="title-line">Elevate Your</span>
+        <span class="title-line golden">Natural Beauty</span>
+      </h1>
+      <p class="hero-subtitle">
+        Where artistry meets luxury. Experience transformative beauty services crafted by our expert stylists in a
+        serene, modern sanctuary.
+      </p>
+      <div class="hero-cta">
+        <a href="#appointment" class="btn-primary">
+          <span>Book Appointment</span>
+          <svg viewBox="0 0 24 24" width="18" height="18">
+            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" />
+          </svg>
+        </a>
+        <a href="#services" class="btn-secondary">
+          <span>Explore Services</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num" data-target="2500">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Happy Clients</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="30">0</span><span class="stat-plus">+</span>
+          <span class="stat-label">Expert Stylists</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image-side">
+      <div class="hero-img-frame">
+        <div class="img-placeholder">
+          <div class="salon-illustration">
+            <div class="si-mirror"></div>
+            <div class="si-chair"></div>
+            <div class="si-scissors">✂</div>
+            <div class="si-sparkles">✨</div>
+          </div>
+        </div>
+        <div class="float-card card1">
+          <span class="fc-icon">⭐</span>
+          <div>
+            <strong>4.9/5</strong>
+            <small>200+ Reviews</small>
+          </div>
+        </div>
+        <div class="float-card card2">
+          <span class="fc-icon">💆</span>
+          <div>
+            <strong>Premium</strong>
+            <small>Services</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT SECTION ═══ -->
+  <section id="about" class="about-section section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-wrapper">
+            <div class="about-img-bg"></div>
+            <div class="about-img-main">
+              <div class="about-icon-display">
+                <span>💇</span>
+                <span>💅</span>
+                <span>🌸</span>
+                <span>✨</span>
+              </div>
+            </div>
+            <div class="experience-badge">
+              <span class="exp-num">15</span>
+              <span class="exp-text">Years of<br>Excellence</span>
+            </div>
+          </div>
+          <div class="about-dots"></div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">✦ Our Story</div>
+          <h2 class="section-title">Crafting Beauty<br><span class="golden">Since 2009</span></h2>
+          <p class="about-desc">
+            Welcome to <strong>Glamour Salon</strong>, your premier destination for world-class beauty and hair
+            services. For over 15 years, we have been transforming looks and boosting confidence for thousands of
+            clients.
+          </p>
+          <p class="about-desc">
+            Our team of highly trained stylists and beauty professionals are dedicated to providing personalised
+            services using the finest products. We blend traditional techniques with cutting-edge trends.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <span class="fi-icon">🏆</span>
+              <div>
+                <strong>Award Winning</strong>
+                <small>Best Salon 2023 & 2024</small>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="fi-icon">🌿</span>
+              <div>
+                <strong>Organic Products</strong>
+                <small>100% premium & eco-friendly</small>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="fi-icon">👩‍🎨</span>
+              <div>
+                <strong>Expert Team</strong>
+                <small>Certified professional stylists</small>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="fi-icon">🛡️</span>
+              <div>
+                <strong>Hygienic</strong>
+                <small>Hospital-grade cleanliness</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SERVICES SECTION ═══ -->
+  <section id="services" class="services-section section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✦ What We Offer</div>
+        <h2 class="section-title">Our <span class="golden">Premium Services</span></h2>
+        <p class="section-subtitle">From haircuts to full beauty transformations, we offer a complete range of services
+          tailored just for you.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-service="Haircut & Styling">
+          <div class="sc-icon">✂️</div>
+          <h3>Haircut & Styling</h3>
+          <p>Precision cuts and expert styling tailored to your face shape and personality.</p>
+          <div class="sc-price">From <strong>LKR 1,500</strong></div>
+          <a href="#appointment" class="sc-btn">Book Now</a>
+        </div>
+        <div class="service-card featured" data-service="Hair Coloring">
+          <div class="sc-badge">Popular</div>
+          <div class="sc-icon">🎨</div>
+          <h3>Hair Coloring</h3>
+          <p>Vibrant colors, balayage, highlights & full coloring using premium products.</p>
+          <div class="sc-price">From <strong>LKR 3,500</strong></div>
+          <a href="#appointment" class="sc-btn">Book Now</a>
+        </div>
+        <div class="service-card" data-service="Hair Treatment">
+          <div class="sc-icon">💆</div>
+          <h3>Hair Treatment</h3>
+          <p>Deep conditioning, keratin, and repair treatments for healthy, lustrous hair.</p>
+          <div class="sc-price">From <strong>LKR 2,500</strong></div>
+          <a href="#appointment" class="sc-btn">Book Now</a>
+        </div>
+        <div class="service-card" data-service="Facial & Skincare">
+          <div class="sc-icon">🌸</div>
+          <h3>Facial & Skincare</h3>
+          <p>Revitalizing facials and skincare treatments for a glowing, youthful complexion.</p>
+          <div class="sc-price">From <strong>LKR 2,000</strong></div>
+          <a href="#appointment" class="sc-btn">Book Now</a>
+        </div>
+        <div class="service-card" data-service="Nail Art & Manicure">
+          <div class="sc-icon">💅</div>
+          <h3>Nail Art & Manicure</h3>
+          <p>Creative nail designs, gel polish, and luxurious manicure & pedicure services.</p>
+          <div class="sc-price">From <strong>LKR 800</strong></div>
+          <a href="#appointment" class="sc-btn">Book Now</a>
+        </div>
+        <div class="service-card" data-service="Bridal Package">
+          <div class="sc-icon">👰</div>
+          <h3>Bridal Package</h3>
+          <p>Complete bridal makeover including hair, makeup, and beauty for your special day.</p>
+          <div class="sc-price">From <strong>LKR 15,000</strong></div>
+          <a href="#appointment" class="sc-btn">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ APPOINTMENT SECTION ═══ -->
+  <section id="appointment" class="appointment-section section">
+    <div class="container">
+      <div class="appt-wrapper">
+        <div class="appt-info">
+          <div class="section-tag">✦ Reserve Your Slot</div>
+          <h2 class="section-title">Book Your<br><span class="golden">Appointment</span></h2>
+          <p class="appt-desc">Choose your preferred service and time. Our team will be ready to make you look and feel
+            amazing.</p>
+          <div class="appt-features">
+            <div class="apf-item">
+              <span>📅</span><span>Flexible scheduling</span>
+            </div>
+            <div class="apf-item">
+              <span>✅</span><span>Instant confirmation</span>
+            </div>
+            <div class="apf-item">
+              <span>🔔</span><span>Reminder notifications</span>
+            </div>
+            <div class="apf-item">
+              <span>🔄</span><span>Easy rescheduling</span>
+            </div>
+          </div>
+          <div class="working-hours">
+            <h4>Working Hours</h4>
+            <div class="hours-list">
+              <span>Mon – Fri</span><strong>9:00 AM – 7:00 PM</strong>
+              <span>Saturday</span><strong>9:00 AM – 6:00 PM</strong>
+              <span>Sunday</span><strong>10:00 AM – 4:00 PM</strong>
+            </div>
+          </div>
+        </div>
+        <div class="appt-form-wrapper">
+          <form id="appointmentForm" class="appt-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptName">Full Name *</label>
+                <input type="text" id="apptName" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="apptPhone">Phone Number *</label>
+                <input type="tel" id="apptPhone" name="phone" placeholder="+94 7X XXX XXXX" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="apptEmail">Email Address *</label>
+              <input type="email" id="apptEmail" name="email" placeholder="you@email.com" required />
+            </div>
+            <div class="form-group">
+              <label>Select Service *</label>
+              <input type="hidden" id="apptService" name="service" required />
+              <div class="custom-select" id="serviceDropdown">
+                <div class="cs-trigger" id="serviceTrigger">
+                  <span class="cs-value" id="serviceValue">-- Choose a service --</span>
+                  <svg class="cs-arrow" viewBox="0 0 24 24" width="16" height="16">
+                    <polyline points="6 9 12 15 18 9" stroke="currentColor" stroke-width="2" fill="none"
+                      stroke-linecap="round" />
+                  </svg>
+                </div>
+                <div class="cs-options" id="serviceOptions">
+                  <div class="cs-option" data-value="Haircut &amp; Styling">✂️ <span>Haircut &amp; Styling</span></div>
+                  <div class="cs-option" data-value="Hair Coloring">🎨 <span>Hair Coloring</span></div>
+                  <div class="cs-option" data-value="Hair Treatment">💆 <span>Hair Treatment</span></div>
+                  <div class="cs-option" data-value="Facial &amp; Skincare">🌸 <span>Facial &amp; Skincare</span></div>
+                  <div class="cs-option" data-value="Nail Art &amp; Manicure">💅 <span>Nail Art &amp; Manicure</span>
+                  </div>
+                  <div class="cs-option" data-value="Bridal Package">👰 <span>Bridal Package</span></div>
+                  <div class="cs-option" data-value="Other">✦ <span>Other Service</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="apptDate">Preferred Date *</label>
+                <input type="date" id="apptDate" name="date" required />
+              </div>
+              <div class="form-group">
+                <label>Preferred Time *</label>
+                <input type="hidden" id="apptTime" name="time" required />
+                <div class="custom-select" id="timeDropdown">
+                  <div class="cs-trigger" id="timeTrigger">
+                    <span class="cs-value" id="timeValue">-- Select time --</span>
+                    <svg class="cs-arrow" viewBox="0 0 24 24" width="16" height="16">
+                      <polyline points="6 9 12 15 18 9" stroke="currentColor" stroke-width="2" fill="none"
+                        stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <div class="cs-options" id="timeOptions">
+                    <div class="cs-placeholder">📅 Select a date first</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="apptMessage">Special Requests</label>
+              <textarea id="apptMessage" name="message" rows="3"
+                placeholder="Any special requests or notes..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <span>Confirm Appointment</span>
+              <svg viewBox="0 0 24 24" width="18" height="18">
+                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"
+                  stroke-linecap="round" />
+              </svg>
+            </button>
+          </form>
+          <div id="formSuccess" class="form-success hidden">
+            <div class="success-icon">✅</div>
+            <h3>Appointment Confirmed!</h3>
+            <p id="successDetails"></p>
+            <button onclick="resetForm()" class="btn-secondary" style="margin-top:1rem;">Book Another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="testimonials-section section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✦ Client Love</div>
+        <h2 class="section-title">What Our <span class="golden">Clients Say</span></h2>
+      </div>
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="tc-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Absolutely amazing experience! My hair has never looked better. The stylists here are true artists. I've
+            been coming here for 3 years and never disappointed!"</p>
+          <div class="tc-author">
+            <div class="tc-avatar">P</div>
+            <div><strong>Priya Wickramasinghe</strong><small>Regular client</small></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="tc-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Booked my bridal package here and it was the best decision. The entire team made me feel like a queen on
+            my special day. Truly exceptional service!"</p>
+          <div class="tc-author">
+            <div class="tc-avatar">N</div>
+            <div><strong>Nilmini Fernando</strong><small>Bridal client</small></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="tc-stars">⭐⭐⭐⭐⭐</div>
+          <p>"The ambiance is luxurious and the staff is so professional. My color treatment turned out exactly how I
+            imagined. Highly recommend Glamour Salon!"</p>
+          <div class="tc-author">
+            <div class="tc-avatar">S</div>
+            <div><strong>Sanduni Perera</strong><small>Loyal client</small></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="tc-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Top-notch service from start to finish. The online booking system made it so easy to schedule my
+            appointment. Modern, clean, and truly talented team!"</p>
+          <div class="tc-author">
+            <div class="tc-avatar">A</div>
+            <div><strong>Amali Jayasuriya</strong><small>New client</small></div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </section>
+
+  <!-- ═══ LOCATION SECTION ═══ -->
+  <section id="location" class="location-section section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">✦ Find Us</div>
+        <h2 class="section-title">Our <span class="golden">Location</span></h2>
+      </div>
+      <div class="location-grid">
+        <div class="location-info">
+          <div class="loc-card">
+            <div class="loc-icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>123 Galle Road, Colombo 03<br>Sri Lanka</p>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+94 11 234 5678<br>+94 77 987 6543</p>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <p>hello@glamoursalon.lk<br>bookings@glamoursalon.lk</p>
+            </div>
+          </div>
+          <div class="loc-card">
+            <div class="loc-icon">🕐</div>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Mon–Fri: 9am–7pm<br>Sat: 9am–6pm | Sun: 10am–4pm</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" width="20" height="20">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" fill="currentColor" />
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" width="20" height="20">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor"
+                  stroke-width="2" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor"
+                  stroke-width="2" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" />
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" width="20" height="20">
+                <path
+                  d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="map-wrapper">
+          <div class="map-container">
+            <iframe title="Glamour Salon Location"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.0539793986086!2d79.8481653!3d6.9108064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae25977e8e31b39%3A0x7f3b0dbcf0c1a6b1!2sGalle%20Rd%2C%20Colombo!5e0!3m2!1sen!2slk!4v1700000000000"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <a href="https://maps.google.com/?q=Galle+Road+Colombo+03" target="_blank" class="get-directions-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16">
+              <polygon points="3 11 22 2 13 21 11 13 3 11" fill="currentColor" />
+            </svg>
+            Get Directions
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-icon">✦</span>
+              <span class="logo-text">Glamour<em>Salon</em></span>
+            </div>
+            <p>Your luxury beauty destination. Transforming looks and boosting confidence since 2009.</p>
+          </div>
+          <div class="footer-links">
+            <h5>Quick Links</h5>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#appointment">Appointment</a>
+            <a href="#location">Location</a>
+          </div>
+          <div class="footer-links">
+            <h5>Services</h5>
+            <a href="#appointment">Haircut & Styling</a>
+            <a href="#appointment">Hair Coloring</a>
+            <a href="#appointment">Facial & Skincare</a>
+            <a href="#appointment">Nail Art</a>
+            <a href="#appointment">Bridal Package</a>
+          </div>
+          <div class="footer-contact">
+            <h5>Contact</h5>
+            <p>📍 123 Galle Road, Colombo 03</p>
+            <p>📞 +94 11 234 5678</p>
+            <p>📧 hello@glamoursalon.lk</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 Glamour Salon. All rights reserved. | Crafted with 💛 in Sri Lanka</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden">
+    <span id="toastMsg"></span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
